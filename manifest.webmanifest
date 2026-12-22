@@ -1,0 +1,15 @@
+{
+  "name": "Save Point · Final Fantasy VII",
+  "short_name": "Save Point",
+  "description": "PS4 trophy and missables companion for the original Final Fantasy VII.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafbf8",
+  "theme_color": "#fafbf8",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

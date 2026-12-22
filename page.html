@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Save Point · Final Fantasy VII · PS4</title>
+<meta name="theme-color" content="#fafbf8">
+<meta name="apple-mobile-web-app-title" content="Save Point">
+<meta name="description" content="An unofficial, spoiler-aware trophy and missables companion for the original Final Fantasy VII on PS4.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<style>
+@font-face{font-family:DM;src:url(data:font/ttf;base64,@sans.ttf)}
+@font-face{font-family:DM;src:url(data:font/ttf;base64,@bold.ttf);font-weight:600 900}
+@font-face{font-family:Book;src:url(data:font/ttf;base64,@serif.ttf)}
+*{box-sizing:border-box}
+:root{--ink:#182f32;--jade:#006b5b;--muted:#54696b;--line:#dfe6e1;--tint:#e1f1eb;--bg:#fafbf8;--paper:#fffffe;color:var(--ink);background:var(--bg);font:16px DM,system-ui,sans-serif;color-scheme:light}
+body,h1,h2,p{margin:0}button,input,select{font:inherit;color:inherit}button,summary{cursor:pointer;touch-action:manipulation}button{background:none;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;font-weight:600;font-size:.9rem}button:hover,summary:hover{color:var(--jade);background:#edf4f0}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #49aa9d;outline-offset:2px}svg{height:20px;width:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.wrap{width:min(1100px,92%);margin:auto}header,.row,.brand,.tools,.stats,.loc,.tag,.tabs,.head,.foot,.between{display:flex;align-items:center}
+header,.between,.foot,.head{justify-content:space-between}
+header{height:76px}.brand{gap:9px;font:1.55rem Book,Georgia;letter-spacing:-.8px}.brand svg{width:36px;height:36px;color:var(--jade);stroke:none;fill:currentColor}
+.tools{gap:5px}.tools button,.icon{width:44px;border-radius:50%}.tools svg{width:22px;height:22px}.stats{font-size:.85rem;gap:9px;border-right:1px solid #d7dfda;margin-right:10px;padding-right:20px}.stats b{font-variant-numeric:tabular-nums}.ring{background:conic-gradient(var(--jade) var(--p),#dce5e0 0);border-radius:50%;width:24px;height:24px;padding:4px}.ring:before{content:'';display:block;height:100%;background:var(--bg);border-radius:50%}
+.hero{position:relative;overflow:hidden;border-radius:17px;height:224px;background:#f8f8f2 url(data:image/webp;base64,@art.webp) no-repeat right center;background-size:auto 100%;display:flex;flex-direction:column;justify-content:center;padding:0 4%;box-shadow:inset 0 0 0 1px #2a514814;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f3f5ed 5%,#f3f5eddd 30%,transparent 58%)}
+.eyebrow,.tag,.cap{font-weight:700;font-size:.71rem;color:var(--jade);text-transform:uppercase;letter-spacing:1.6px}.hero .eyebrow{display:flex;align-items:center;gap:10px}.hero .eyebrow:before{content:'';width:24px;height:2px;background:var(--jade)}
+h1,h2{font:normal 3.45rem/1.14 Book,Georgia,serif;letter-spacing:-2.1px}h1{margin:9px 0 7px}h1 span{color:var(--jade)}.hero p{font-size:1.05rem;color:#425957}
+nav{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid #cedbd4;padding-top:10px}.tabs{gap:18px}.tabs button{gap:9px;padding:0 18px;border-bottom:3px solid transparent;height:56px;color:var(--muted);font-size:1rem}.tabs button.on{border-color:var(--jade);color:var(--jade)}.tabs svg{width:21px;height:21px}.tabs small{font-weight:400;font-size:.78rem;color:var(--muted)}.filter{padding:0 12px;border:1px solid #cedbd4;border-radius:9px;background:var(--paper);min-height:38px}.filter.on{color:var(--jade);border-color:var(--jade);background:var(--tint)}
+main{display:grid;grid-template-columns:265px minmax(0,1fr);gap:48px;margin:30px 0 70px}aside{align-self:start;position:sticky;top:95px;max-height:calc(100dvh - 110px);overflow:auto}.cap{color:var(--muted);margin:3px 12px 14px}.area{display:flex;width:100%;text-align:left;justify-content:flex-start;gap:12px;line-height:1.25;border-radius:8px;color:#516367;font-weight:400;padding:11px 12px;margin:2px 0}.num{color:#687c7b;font-size:.78rem;font-variant-numeric:tabular-nums;min-width:18px;text-align:center}.area.on,.choice.on{background:var(--tint);color:var(--jade);font-weight:700}.on .num{color:inherit}.area svg{margin-left:auto;width:16px;height:16px}.quick{border-top:1px solid var(--line);margin-top:15px;padding:12px 10px;color:var(--jade);width:100%;justify-content:flex-start}
+h2{font-size:2.05rem;letter-spacing:-.95px}.head{gap:10px;margin:0 0 18px}.head .eyebrow{margin-bottom:5px}.count{font-size:.84rem;color:var(--muted);white-space:nowrap}.meter{height:5px;background:#dfe8e2;border-radius:5px;margin:7px 0;width:106px;overflow:hidden}.meter div{height:100%;background:var(--jade);transition:width .2s}
+article{display:flex;position:relative;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:13px;margin:0 0 12px;box-shadow:0 2px 3px #10362804;padding:19px 19px 19px 10px;scroll-margin:90px 0 0}
+.check{flex:none;width:46px;margin-top:-2px;border-radius:12px}.check i{display:grid;place-items:center;width:23px;height:23px;border:1.65px solid #92a7a4;border-radius:7px;color:transparent}.check:hover i{border-color:var(--jade)}.check svg{width:17px;stroke-width:2.5}.check[aria-pressed="true"] i{background:var(--jade);border-color:var(--jade);color:white}.done{background:#f2f6f2}.done h3{text-decoration:line-through;color:var(--muted)}.copy{flex:1;min-width:0;padding:0 29px 0 5px}.loc{flex-wrap:wrap;gap:6px 10px;font-size:.8rem;color:var(--muted);font-weight:500}.tag{color:#76519d;gap:5px;letter-spacing:.85px;font-size:.68rem}.tag svg{width:15px;height:15px;stroke-width:2}.tag.P{color:#90600b}.tag.R{color:#106c60}.tag.M{color:#ad4535}.where:before{content:"";display:inline-block;height:11px;width:1px;background:#cfdbd6;margin-right:10px;vertical-align:middle}
+h3{font-size:1.15rem;line-height:1.28;letter-spacing:-.35px;margin:7px 0 5px}p{font-size:.96rem;line-height:1.55;color:#425356}b,strong{color:var(--ink)}.ref{position:absolute;top:6px;right:6px;color:#657c79;width:43px;border-radius:10px}.ref svg{width:17px}details{margin:9px 0 -5px}summary{list-style:none;display:inline-flex;align-items:center;gap:7px;min-height:36px;font-size:.84rem;font-weight:700;color:var(--jade)}summary::-webkit-details-marker{display:none}summary svg{width:17px}details p{padding:12px;background:#f0f5f2;border-radius:8px}
+.foot{gap:10px;margin:22px 0}.foot button,.primary{border-radius:9px;padding:8px 16px;min-height:46px}.primary,.primary:hover{color:white;background:var(--jade)}.primary:hover{background:#135448}.foot button:last-child{margin-left:auto}.empty{padding:28px;text-align:center;border:1px dashed #acbfb6;border-radius:12px}.empty p{margin:10px}
+dialog{color:var(--ink);border:0;border-radius:18px;padding:0;max-height:84dvh;width:min(480px,94vw);box-shadow:0 20px 80px #082a2938;background:var(--paper)}dialog::backdrop{background:#11292a66}dialog .between{position:sticky;top:0;background:var(--paper);padding:12px 14px 6px 23px;z-index:1}dialog h2{font-size:1.6rem}#content{padding:6px 23px 23px}dialog p{margin:5px 0 15px;font-size:.93rem}.choice,a{display:flex;width:100%;align-items:center;text-align:left;justify-content:space-between;gap:10px;min-height:49px;font-size:.93rem;padding:10px;border-radius:8px;margin:3px 0}a{color:var(--jade);text-decoration:none;background:#f1f6f2}a:hover{text-decoration:underline}.choice small{font-weight:400;color:var(--muted)}hr{border:none;border-bottom:1px solid var(--line);margin:15px 0}input{border-radius:9px;padding:12px;border:1px solid #b2c5be;width:100%;background:var(--bg)}#results{max-height:45dvh;overflow:auto;margin-top:10px}#results button{display:block}#results small{display:block;margin-bottom:5px}#notice{font-size:.8rem;color:#a34632}.mobile{display:none}
+@media(max-width:1010px){.hero{height:190px}.hero:before{background:linear-gradient(90deg,#f3f5ed 10%,#f3f5ede0 36%,transparent 60%)}h1{font-size:2.8rem}main{grid-template-columns:215px 1fr;gap:25px}.tabs{gap:4px}}
+@media(max-width:780px){.wrap{width:min(94%,680px)}header{height:62px}.brand{font-size:1.35rem}.brand svg{width:31px;height:31px}.stats{padding-right:12px;margin-right:2px;font-size:.78rem;gap:7px}.ring{width:19px;height:19px;padding:3px}main{display:block;margin:9px 0 40px}aside,.wide,.tabs small{display:none}.mobile{display:flex}.jump{width:100%;justify-content:space-between;gap:7px;font-size:1.2rem;letter-spacing:-.5px;text-align:left}.jump span{flex:1}.jump small{font-size:.8rem;color:var(--muted);font-weight:400;letter-spacing:0}.head{display:none}nav{border:0;padding-top:3px}.tabs{flex:1;justify-content:space-between;gap:0;margin-right:12px}.tabs button{height:49px;flex:1;padding:0 5px;font-size:.92rem;gap:6px}.tabs svg{width:18px}.filter{min-width:40px;padding:0 8px;gap:0}.bar{border-bottom:1px solid var(--line)}.jump{height:56px}.jump svg{color:var(--jade)}.meter{width:100%;height:3px;margin:0}.hero{height:166px}.hero:before{background:linear-gradient(90deg,#f3f5ed 5%,#f3f5edee 32%,transparent 70%)}.hero p{font-size:.9rem}h1{font-size:2.35rem}.tools{gap:0}.tools button{width:40px}.tools svg{width:20px}.quick{margin:0}article{scroll-margin-top:125px}}
+@media(max-width:560px){.wrap{width:100%;padding:0 15px}header{margin:0 -4px 0 0}.hero{height:154px;padding:0 0 0 16px;background-size:auto 112px;background-position:calc(100% + 14px) bottom;background-color:#d5e8e6;border-radius:12px}.hero:before{background:linear-gradient(104deg,#f3f5ed 8%,#f3f5ede6 39%,transparent 65%)}h1{font-size:2.07rem;letter-spacing:-1.35px;line-height:.97;margin:8px 0;max-width:175px}h1 span{display:inline}.hero .eyebrow{font-size:.6rem;letter-spacing:1.2px;gap:6px}.hero .eyebrow:before{width:16px}.hero p{font-size:.8rem;max-width:145px;line-height:1.32;color:#263d3c}.copy{padding:0}.check{width:44px;margin-top:-4px}.check i{width:21px;height:21px}article{padding:15px 14px 16px 1px;margin-bottom:10px}.loc{padding-right:24px;gap:4px 7px;font-size:.74rem}.where:before{margin-right:7px}.tag{font-size:.635rem}.ref{right:0;top:2px}.ref svg{width:16px}h3{font-size:1.07rem;margin:7px 0 5px}p{font-size:.945rem;line-height:1.49}.jump{font-size:1.07rem;line-height:1.15}.foot button{font-size:.84rem;padding:7px 12px}.foot{gap:4px}.stats{border:none;padding:0;margin:0 4px}.brand{gap:5px;font-size:1.22rem}.brand svg{width:28px}dialog{margin:auto auto 0;width:100%;max-width:none;border-radius:19px 19px 0 0;padding-bottom:env(safe-area-inset-bottom)}}
+@media(max-width:370px){.wrap{padding:0 10px}.ring{display:none}.tabs button{font-size:.84rem}.tabs{margin-right:6px}.hero{background-position:calc(100% + 26px) bottom;background-size:auto 100px}h1{font-size:1.84rem}.hero:before{background:linear-gradient(100deg,#f3f5ed 12%,#f3f5eddd 46%,transparent 72%)}}
+.trophy{border-bottom:1px solid var(--line)}.trophy .choice small{display:block;font-size:.81rem;margin-top:3px}.trophy .icon{flex:none}.trophy .choice{margin:0}.tools .trophyBtn{color:var(--jade)}@media(max-width:370px){.tools button{width:36px}.brand{font-size:1.1rem}}
+#gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+#gallery:empty{display:none}
+.thumb{display:block;text-align:left;min-width:0;border-radius:10px;color:var(--muted);font-size:.82rem}
+.thumb span{display:block;margin:6px 1px 0;overflow-wrap:anywhere}
+.frame{display:grid;place-items:center;isolation:isolate;position:relative;overflow:hidden;border-radius:10px;aspect-ratio:1.78;background:#dce7e1}
+.frame img{width:100%;height:100%;position:absolute;object-fit:cover;z-index:-1}
+.frame i{position:absolute;right:7px;bottom:7px;border-radius:6px;padding:4px;display:flex;background:#102325b8;color:#fbfffc}
+.frame svg{width:16px;height:16px}.thumb:hover i{background:var(--jade)}
+.frame.masked,.cover{background:#223f40;color:#fafbf8;font-size:.78rem;gap:4px;display:flex;justify-content:center;align-items:center}
+dialog.viewer{width:min(840px,96vw);max-height:96dvh}
+.viewer #content{padding:0 16px 12px}
+.viewer h2{font-size:1.35rem}.viewer .between{padding:3px 12px 2px 18px}
+#screen{display:block;width:100%;height:auto;max-height:58dvh;object-fit:contain;background:#112123;border-radius:10px}
+.cover{width:100%;border-radius:10px;height:min(46dvh,55vw);font-size:.96rem}
+.cover:hover{background:#235551;color:#fafbf8}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:6px 0}
+.pager .primary{font-size:.86rem;min-height:44px;padding:8px 14px}
+.credit{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:.8rem}
+.credit a{width:auto;background:none;margin:0;padding:0;font-size:inherit;gap:4px}
+.credit svg{width:14px}
+html:has(dialog[open]){overflow:hidden}
+@media(max-width:560px){
+ #gallery{gap:8px;margin:12px 0 15px}
+ .thumb{font-size:.74rem;align-self:start;line-height:1.18}
+ .frame{border-radius:7px;aspect-ratio:1.42}
+ .frame i{bottom:4px;right:4px;padding:3px}
+ .frame i svg{width:13px;height:13px}
+ .frame.masked{font-size:.72rem}
+ dialog.viewer{width:100%}
+ .viewer #content{padding:0 12px 7px}
+ .credit{font-size:.74rem}
+}
+@media(max-height:500px){.viewer #content{padding-bottom:0}.viewer .pager{margin:0}.viewer .credit a{min-height:30px}#screen{max-height:calc(96dvh - 130px)}}
+#route{display:flex;align-items:center;justify-content:space-between;margin:-6px 0 7px;gap:10px}
+#route button,.schedule{font-size:.84rem;color:var(--jade);border-radius:6px}
+#route svg,.schedule svg{width:17px;height:17px}
+#route .switcher{color:var(--ink)}
+.switcher i{display:block;width:31px;height:18px;border-radius:16px;background:#bccbc7;padding:3px}
+.switcher i:after{display:block;content:'';width:12px;height:12px;background:var(--paper);border-radius:50%}
+.switcher[aria-pressed=true] i{background:var(--jade)}
+.switcher[aria-pressed=true] i:after{transform:translateX(13px)}
+.key{margin:15px 0}.key p{margin:4px 0}
+.tag.D{color:#a3442a}.tag.M{color:#75541c}.tag.P{color:#235b88}
+.instructions.reminder{margin:0 0 10px}
+.instructions.reminder summary{font-size:.86rem}
+.instructions,.spoiler{margin:5px 0 -6px}
+.instructions summary,.spoiler summary{min-height:40px;padding:3px 0;line-height:1.3}
+.instructions[open] summary svg{transform:rotate(180deg)}
+.direct p{margin-top:6px}.instructions p{background:#f2f6f3;border-radius:0;padding:10px 12px;font-size:.92rem;margin:0}
+.instructions p+p{border-top:1px solid #dbe5df}
+.instructions p:first-child{border-radius:8px 8px 0 0}
+.instructions p:last-child{border-radius:0 0 8px 8px;margin-bottom:10px}
+.instructions p:only-child{border-radius:8px}
+.instructions+.spoiler{margin-top:1px}
+.schedule{display:flex;min-height:40px;margin-top:3px}
+.wins{display:grid;grid-template-columns:auto auto;font-size:.92rem;line-height:1.45}
+.wins dd,.wins dt{padding:9px 2px;margin:0;border-bottom:1px solid var(--line)}
+.wins dt{padding-right:18px;color:var(--jade);font-weight:700}
+#status{padding:0;margin-bottom:6px}
+@media(max-width:780px){#route{margin:-5px 0 2px}#gallery{margin-top:2px}}
+.tip{background:#fff9e9;border-color:#e9dfbf;box-shadow:none}
+.tip .bulb{width:46px;flex:none;display:grid;place-items:center;color:#865911}
+.bulb svg{background:#faebbf;border-radius:50%;width:31px;height:31px;padding:6px}
+.tag.T,#route .tipSwitch{color:#815512}
+.tip .tag svg{display:none}
+.tip .ref{color:#776541}
+.tip .spoiler p{background:#f9edc9}
+#route .tipSwitch{gap:5px;padding:0 8px}
+#route .tipSwitch[aria-pressed=true]{background:#faebbf}
+#route .tipSwitch[aria-pressed=true] svg:last-child{width:14px}
+#line[hidden]{display:none}
+@media(max-width:560px){.tip .bulb{width:44px}.bulb svg{width:27px;height:27px;padding:5px}#route{gap:4px}#route button{gap:5px}}
+@media(max-width:380px){#route button{font-size:.78rem}#route .switcher svg,#route .tipSwitch[aria-pressed=true] svg:first-child{display:none}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M37 1 20 9l-8 3A12 12 0 1 0 27 25L32 9 21 20l-4 1L34 5 15 18l-5 1Z"/><path d="m20 28 15-13-11 15-8 5Z" opacity=".52"/><circle cx="12" cy="26" r="5" fill="#fafbf8"/></svg>Save Point</div><div class="tools"><div class="stats" id="progress"></div><button class="trophyBtn" aria-label="PS4 trophy checklist" onclick="trophyBook()" id="trophies"></button><button id="search" aria-label="Search all discs"></button><button id="settings" aria-label="Guide settings"></button></div></header>
+<div class="hero"><div class="eyebrow">PS4 · 1997 original</div><h1>Final Fantasy&nbsp;<span>VII</span></h1><p>Platinum &amp; missables companion</p></div>
+<nav><div class="between bar"><div class="tabs"></div><button class="filter" id="filter" aria-label="Filter checkpoints"></button></div><button class="mobile jump" id="jump"></button><div id="line" class="meter mobile"></div></nav>
+<div id="notice"></div>
+<main><aside></aside><section><div class="head"></div><div id="route"></div><div id="gallery" aria-label="Area screenshots"></div><div id="cards"></div><div class="foot"></div></section></main>
+</div>
+<dialog aria-labelledby="modal"><div class="between"><h2 id="modal"></h2><button class="icon" aria-label="Close" id="close"></button></div><div id="content"></div></dialog>
+<script>
+const groups=@groups, sources=@sources;
+const icons={
+ T:'M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM9 20h6m-5 3h4M12 17v-6L9 8m3 3 3-3',
+ B:'M20 5c-2-2-6-2-8 1C10 3 6 3 4 5c-3 3-2 7 0 9l8 7 8-7c2-2 3-6 0-9Z',
+ P:'M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v5m-5 1h10',
+ R:'M7 4h10l5 6-10 11L2 10Zm-5 6h20M12 4l-4 6 4 11 4-11Z',
+ M:'M3 19 11 4q1-2 2 0l8 15q1 2-1 2H4q-2 0-1-2ZM12 10v4m0 3v.3',
+ disc:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM6 10q1-3 4-4m8 8q-1 3-4 4',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5',
+ settings:'M3 6h18M3 12h18M3 18h18',
+ filter:'M3 7h5m5 0h8M3 17h10m5 0h3M13 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Zm5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z',
+ ref:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14',
+ ok:'m5 12 5 5 9-10',close:'m6 6 12 12M6 18 18 6',down:'m6 9 6 6 6-6',right:'m9 6 6 6-6 6',left:'m15 6-6 6 6 6',link:'M6 18 18 6M7 6h11v11',eye:'M3 3l18 18M9 5q8-2 13 7l-3 4M6 6l-4 6q7 10 15 6M9 9q-1 7 6 6',
+};
+const $=s=>document.querySelector(s),ic=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[k]+'"/></svg>',pad=n=>String(n).padStart(2,'0');
+icons.info='M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 11v6m0-10v.2';icons.D=icons.M;icons.M=icons.R;
+const labels={B:'Barret route',D:'Trophy deadline',P:'Trophy',M:'Limited loot',R:'Optional',T:'Tips'},key='savepoint-ff7-1',dlg=$('dialog');
+let state={condor:false,trophies:{},d:1,at:[0,0,0,0],done:{},mode:'all',hide:false};
+try{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{$('#notice').textContent='Storage unavailable. Checks will last only for this session.'}};
+const all=groups.flatMap((g,i)=>g.rows.map((a,j)=>Object.assign(a,{i,id:'r'+i+'-'+j}))),areas=d=>groups.filter(g=>g.d===d),num=g=>areas(g.d).indexOf(g)+1;
+const entries=groups.flatMap((g,i)=>{
+ const items=[...g.rows];
+ for(const t of [...g.tips].sort((a,b)=>b.after-a.after)){
+  t.i=i;
+  items.splice(t.after,0,t)
+ }
+ g.items=items;
+ return items
+});
+const tipCount=n=>n+(n===1?' tip':' tips');
+const completed=a=>!!state.done[a.id],sum=rows=>rows.filter(completed).length;
+const tag=t=>'<span class="tag '+t+'">'+ic(t)+labels[t]+'</span>';
+const matches=a=>state.mode==='all'||state.mode==='checks'&&a.t!=='T'||state.mode===a.t||state.mode==='platinum'&&['D','P','B'].includes(a.t);
+const shown=a=>matches(a)&&(state.mode==='T'||!state.hide||a.t!=='T'&&!completed(a));
+const hasVisible=g=>g.items.some(shown);
+const current=()=>areas(state.d)[state.at[state.d]];
+const fill=s=>s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+function modal(title,html){
+ $('#modal').textContent=title;$('#content').innerHTML=html;
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+}
+function showSources(id){refs(entries.find(a=>a.id===id).s)}
+function refs(keys,title='Sources'){
+ modal(title,'<p>Links open in a new tab. External guides may contain spoilers.</p>'+keys.map(k=>'<a href="'+sources[k][1]+'" target="_blank" rel="noopener noreferrer">'+sources[k][0]+ic('link')+'</a>').join(''))
+}
+const choice=(label,action,on=false)=>'<button class="choice '+(on?'on':'')+'" onclick="'+action+'">'+label+(on?ic('ok'):'')+'</button>';
+function filters(){
+ const modes={all:'Everything',checks:'Checkpoints only',platinum:'Platinum only · trophies + Barret',T:ic('T')+' Tips',B:'Barret choices',D:'Trophy deadlines',P:'Other trophy tasks',M:'Limited loot',R:'Optional detours'};
+ modal('Filter guide',Object.entries(modes).map(([k,l])=>choice(l,"mode('"+k+"')",k===state.mode)).join('')+'<hr>'+
+ (state.mode==='T'?'':choice('Hide completed','hideDone()',state.hide))+'<p>Tips are for reading. They never count toward progress. Hide completed shows only unfinished checkpoints.</p>')
+}
+function hideDone(){state.hide=!state.hide;dlg.close();render()}
+function mode(k){if(k==='T'&&state.mode!=='T')state.lastMode=state.mode;state.mode=k;dlg.close();render();if(!hasVisible(current())){const first=groups.find(hasVisible);if(first)go(groups.indexOf(first))}}
+function clearFilters(){state.mode='all';state.hide=false;render()}
+function go(i,id){
+ let g=groups[i];state.d=g.d;state.at[g.d]=num(g)-1;dlg.close();render();
+ if(id){$('#'+id).scrollIntoView({block:'center'});$('#'+id).animate([{background:'#d8f5e9'},{background:'transparent'}],1100)}
+ else if(window.scrollY>document.querySelector('nav').offsetTop-20||window.scrollY>90)window.scrollTo(0,document.querySelector('.hero').getBoundingClientRect().bottom+window.scrollY)
+}
+function disc(d){go(groups.indexOf(areas(d)[state.at[d]]))}
+function areaList(){return areas(state.d).map(g=>'<button class="area '+(g===current()?'on':'')+'" onclick="go('+groups.indexOf(g)+')"><span class="num">'+pad(num(g))+'</span>'+g.name+(g.rows.some(matches)&&g.rows.filter(matches).every(completed)?ic('ok'):g===current()?ic('right'):'')+'</button>').join('')}
+function overview(){
+ modal('Best Bromance','<p>Barret starts at <b>0</b>, behind Aeris at 50, Tifa at 30 and Yuffie at 10. He needs a clear lead at the second story visit. Party choices matter at specific scenes. Fighting together won’t close the gap.</p><p>Buy the flower, take Barret and Red XIII when offered, and save before entering Cosmo Canyon. You can train Aeris between dialogue checks.</p>'+choice('Show Barret’s route from the start',"startBarret()")+choice('Check the mechanics sources',"refs([&quot;jd&quot;,&quot;ter&quot;,&quot;points&quot;,&quot;brom&quot;])")+ '<a target="_blank" rel="noopener noreferrer" href="'+sources.jd[1].replace('Gold-Saucer-Date','Date-Affection-Score-Calculator')+'">External score calculator · spoilers'+ic('link')+'</a>')
+}
+function startBarret(){state.hide=false;state.mode='B';go(0)}
+let offlineStatus = 'Open the hosted guide online to save an offline copy.';
+function reportOffline(message){
+ offlineStatus=message;
+ const el=$('#offlineStatus');
+ if(el)el.textContent=message
+}
+if(location.protocol==='https:' && 'serviceWorker' in navigator){
+ reportOffline('Preparing the guide for offline use…');
+ navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready)
+  .then(()=>reportOffline('Ready offline on this device. Source links need internet.'))
+  .catch(()=>reportOffline('Offline copy unavailable. Reopen the guide while connected.'))
+}
+function backups(){
+ modal('Progress backup','<p>Save your checkmarks, trophies, filters and place on each disc to a file. To move to a different address or device, import that file there.</p>'+
+ choice('Export progress','exportProgress()')+choice('Import progress',"document.getElementById('backupFile').click()")+
+ '<input type="file" hidden id="backupFile" accept=".json,application/json" onchange="readBackup(this.files[0])"><p id="backupMessage" role="status"></p><hr><p id="offlineStatus">'+offlineStatus+'</p>')
+}
+function exportProgress(){
+ const link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({format:key,state})],{type:'application/json'}));
+ link.download='save-point-'+new Date().toISOString().slice(0,10)+'.json';
+ document.body.appendChild(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(link.href),60000)
+}
+function checkedMap(map,valid){
+ if(!map||typeof map!=='object'||Array.isArray(map))throw Error();
+ const result={};
+ for(const [id,value] of Object.entries(map)){
+  if(!valid.has(id)||typeof value!=='boolean')throw Error();
+  if(value)result[id]=true
+ }
+ return result
+}
+function parseBackup(data){
+ if(data?.format!==key)throw Error();
+ const {d,at,done,trophies,condor,hide,mode,lastMode='all'}=data.state;
+ const modes=['all','checks','platinum',...Object.keys(labels)];
+ if(!modes.includes(mode)||!modes.includes(lastMode)||lastMode==='T'||
+    ![1,2,3].includes(d)||!Array.isArray(at)||at.length!==4||at[0]!==0||
+    ![1,2,3].every(i=>Number.isInteger(at[i])&&areas(i)[at[i]])||
+    typeof condor!=='boolean'||typeof hide!=='boolean')throw Error();
+ return {d,at,condor,hide,mode,lastMode,done:checkedMap(done,new Set(all.map(a=>a.id))),
+         trophies:checkedMap(trophies,new Set(trophyMap.map((_,i)=>String(i))))}
+}
+async function readBackup(file){
+ if(!file)return;
+ const message=$('#backupMessage');
+ try{
+  if(file.size>65536)throw Error();
+  const next=parseBackup(JSON.parse(await file.text()));
+  if(!message.isConnected||!dlg.open)return;
+  modal('Restore progress?','<p>This backup has <b>'+Object.keys(next.done).length+' checkpoints</b> and <b>'+Object.keys(next.trophies).length+' trophies</b>. It will replace this browser’s current progress and return you to '+areas(next.d)[next.at[next.d]].name+'.</p>'+
+   choice('Keep current progress','backups()')+'<button class="choice" id="restore">Restore backup</button>');
+  $('#restore').onclick=()=>{state=next;go(groups.indexOf(current()))}
+ }catch{
+  message.textContent='Choose a valid Save Point backup. Your progress is unchanged.';
+  if(message.isConnected)$('#backupFile').value=''
+ }
+}
+function settings(){
+ modal('Field guide','<p>Use the area list to jump ahead. Tap a square to mark a check, or '+ic('ref')+' to see its sources. Progress and the last area on each disc are saved in this browser.</p>'+choice(ic('B')+' Best Bromance route'+ic('right'),'overview()')+choice(ic('P')+' Platinum deadlines'+ic('right'),'deadline()')+choice(ic('P')+' PS4 trophy checklist'+ic('right'),'trophyBook()')+choice(ic('filter')+' Filters'+ic('right'),'filters()')+choice('Fort Condor trips and prizes'+ic('right'),'fortGuide()')+choice('Progress backup'+ic('right'),'backups()')+choice('Next unchecked checkpoint'+ic('right'),'resumeGuide()')+'<hr><p id="offlineStatus">'+offlineStatus+'</p><p>Plot context stays closed until you tap a spoiler. Area names, rewards and gameplay instructions are visible. Search uses the spoiler-free text only.</p>'+choice('Clear all progress','confirmReset()'))
+}
+function resumeGuide(){if(state.mode==='T')state.mode='all';let a=all.find(a=>matches(a)&&!completed(a));if(!a){modal('Route complete','<p>All checks on this route are done. Review your trophies or switch to everything.</p>'+choice('PS4 trophies','trophyBook()')+choice('Everything','dlg.close();clearFilters()'));return}go(a.i,a.id)}
+function confirmReset(){modal('Clear progress?','<p>This removes saved checks and resets your place on all three discs.</p>'+choice('Keep my progress','dlg.close()')+choice('Clear everything','reset()'))}
+function reset(){state.condor=false;state.lastMode='all';state.trophies={};state.done={};state.at=[0,0,0,0];state.mode='all';state.hide=false;go(0)}
+const trophyMap=[
+ ['First Blood','Win the first battle','r17-2'],
+ ['Breaking New Ground','Use a Limit Break','r17-2'],
+ ['Consummate Cross-dresser','Wall Market selection','r1-3'],
+ ['Best Bromance','Start in Sector 8','r0-0'],
+ ['Fledgling Summoner','Cast a summon','r3-4'],
+ ['Materia Mastermind','Raise materia to level 5','r0-4'],
+ ['Chocochampion','Win a chocobo race','r4-9'],
+ ['Corel’s Angel','Score 10,050 in the arcade','r4-6'],
+ ['Shuriken Join Us','Forest recruit','r7-4'],
+ ['Won’t You Be My Valentine?','Mansion recruit','r6-1'],
+ ['See the Light','Disc 1 Limit deadline','r1-1'],
+ ['Waiting in the Wings','Temple pickup','r8-3'],
+ ['Making Waves','Pagoda reward','r10-2'],
+ ['Bahamutype-0','Keep all four mission rewards','r9-5'],
+ ['The Slash to End All Slashes','Omnislash','r12-3'],
+ ['Loose Cannon','Catastrophe','r11-2'],
+ ['Packing a Punch','Final Heaven','r12-0'],
+ ['A Universe of Pain','Cosmo Memory','r6-0'],
+ ['Meet Your Maker','All Creation','r10-2'],
+ ['Wheel of Fortune','Slots','r5-3'],
+ ['Inner Demons','Chaos','r13-2'],
+ ['Gale Warning','Highwind','r13-1'],
+ ['Diamond Disintegrator','Disc 2 world encounter','r14-0',1],
+ ['Roundtable Destruction','Northeast island','r15-3'],
+ ['Coming Up All Nines','Hold 99,999,999 gil','r16-7'],
+ ['Liege of Leveling','One character at level 99','r16-5'],
+ ['Emerald Eviscerator','Underwater encounter','r17-0',1],
+ ['Transcendant Convoker','Master Summon','r17-0'],
+ ['Ruby Render','Desert encounter','r17-1',1],
+ ['Failure IS an Option','Game Over','r17-2'],
+ ['A Feat of Meteoric Proportions','Complete the game','r17-3'],
+ ['Gaia’s Guardian','All other trophies','r17-3']
+];
+$('#trophies').innerHTML=ic('P');
+function trophyBook(){
+ modal('PS4 trophies','<p id="tally"></p><p>Check trophies as they unlock, separately from area progress. Tap the text to jump to the guide. Opening a hidden checkpoint clears filters.</p>'+trophyMap.map(([name,hint,prefix,hidden],i)=>{
+ let a=all.find(a=>a.id===prefix);
+ return `<div class="row trophy"><button class="check" aria-label="Mark ${hint}" aria-pressed="${!!state.trophies[i]}" onclick="award(this,${i})"><i>${ic('ok')}</i></button><button class="choice" onclick="seek('${a.id}')"><span>${hidden?'Hidden trophy':name}<small>${hint}</small></span>${ic('right')}</button>${hidden?'<button class="icon" aria-label="Reveal spoiler" onclick="revealName(this,'+i+')">'+ic('eye')+'</button>':''}</div>`
+ }).join('')+choice('Trophy sources',"refs([&quot;ach&quot;,&quot;ps&quot;,&quot;catalog&quot;])"));tally()
+}
+function revealName(btn,i){btn.previousElementSibling.querySelector('span').firstChild.textContent=trophyMap[i][0];btn.remove()}
+function tally(){$('#tally').textContent=Object.values(state.trophies).filter(Boolean).length+' / 32 earned'}
+function award(btn,i){state.trophies[i]=!state.trophies[i];btn.setAttribute('aria-pressed',state.trophies[i]);save();tally()}
+
+function deadline(){
+ modal('Platinum deadlines','<p>Four missable PS4 trophies on Disc 1, plus the safer Bahamut ZERO route. Tap to jump to the preparation step.</p>'+[['Best Bromance','r0-0'],['Consummate Cross-dresser','r1-3'],['See the Light','r1-1'],['Waiting in the Wings','r8-3'],['Bahamutype-0 · Disc 2','r9-5']].map(([label,name])=>{let a=all.find(a=>a.id===name);return choice(label+ic('right'),"seek('"+a.id+"')")}).join('')+choice('Roadmap and recovery discussion',"refs([&quot;ps&quot;,&quot;ach&quot;,&quot;zero&quot;])"))
+}
+function seek(id){let a=entries.find(a=>a.id===id);if(!shown(a)){state.hide=false;state.mode='all'}go(a.i,id)}
+function search(){
+ modal('Search all discs','<input id="query" placeholder="Location, item, trophy or tip" aria-label="Search checkpoints and tips" type="search" autocomplete="off"><div id="results"></div>')
+ let q=$('#query');q.focus();q.oninput=()=>{
+ const normalize=s=>s.toLowerCase().replace(/aerith/g,'aeris').replace(/barrett/g,'barret').replace(/[’‘]/g,"'");
+ let words=normalize(q.value.trim()).split(/\s+/);
+ let hits=entries.filter(a=>words.every(w=>normalize([trophyMap.filter(t=>!t[3]&&a.id===t[2]).map(t=>t[0]).join(' '),groups[a.i].name,a.h,a.b,a.w,a.steps.join(" "),labels[a.t],a.t==='B'?'Best Bromance':''].join(' ')).includes(w)))
+ $('#results').innerHTML=q.value.trim()?hits.map(a=>choice('<small>Disc '+groups[a.i].d+' · '+(a.t==='T'?'Tip · ':'')+a.w+'</small>'+a.h,"seek('"+a.id+"')")).join('')||'<p>No matches. Try a place or character name.</p>':'<p>Try “Barret”, “Enemy Skill” or “W-Item”.</p>';$('#results').scrollTop=0
+ };q.oninput()
+}
+function update(){
+ const g=current(),eligible=g.rows.filter(matches),total=eligible.length,n=sum(eligible),p=total?n/total*100:0,route=all.filter(matches);
+ const reading=state.mode==='T',count=tipCount(g.tips.length);
+ $('#progress').innerHTML=reading?ic('T')+tipCount(entries.length-all.length):'<div class="ring" style="--p:'+sum(route)/route.length*100+'%"></div><span><b>'+sum(route)+'</b> / '+route.length+'<span class="wide"> done</span></span>';
+ $('aside').innerHTML='<div class="cap">Areas · Disc '+state.d+'</div>'+areaList()+'<button class="quick" onclick="overview()">'+ic('B')+' Barret route</button>';
+ $('#jump').innerHTML='<span>'+g.name+'</span><small>'+(reading?count:n+' / '+total)+'</small>'+ic('down');
+ $('#line').hidden=reading;
+ $('#line').innerHTML='<div style="width:'+p+'%"></div>';
+ $('.head').innerHTML='<div><div class="eyebrow">Area '+pad(num(g))+'</div><h2>'+g.name+'</h2></div><div class="count">'+(reading?count:n+' of '+total+' checked<div class="meter"><div style="width:'+p+'%"></div></div>')+'</div>';
+ $('.tabs').innerHTML=[1,2,3].map(d=>{let rows=areas(d).flatMap(g=>reading?g.tips:g.rows).filter(matches);return '<button aria-pressed="'+(state.d===d)+'" class="'+(state.d===d?'on':'')+'" onclick="disc('+d+')">'+ic('disc')+' Disc '+d+' <small>'+(reading?tipCount(rows.length):sum(rows)+'/'+rows.length)+'</small></button>'}).join('');
+ $('#filter').classList.toggle('on',state.mode!=='all'||state.hide);save()
+}
+function toggle(id){
+ const el=$('#'+id);state.done[id]=!state.done[id];
+ if(state.hide){render();return}
+ el.classList.toggle('done',state.done[id]);el.querySelector('.check').setAttribute('aria-pressed',state.done[id]);update()
+}
+const images=@images;
+icons.expand='M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6';
+let visibleShots=[],photoIndex=0;
+function thumbnails(group,rows){
+ visibleShots=group.photos.filter(s=>rows.includes(group.rows[s.row-1]));
+ $('#gallery').innerHTML=visibleShots.map((s,i)=>
+  `<button class="thumb" onclick="showPhoto(${i})" aria-label="View ${s.caption} screenshot${s.hidden?', spoiler covered':''}">
+   <div class="frame ${s.hidden?'masked':''}">${s.hidden?ic('eye')+'Spoiler':'<img src="'+images[s.id]+'" alt=""><i>'+ic('expand')+'</i>'}</div>
+   <span>${s.caption}</span></button>`).join('')
+}
+function showPhoto(i,reveal=false){
+ photoIndex=(visibleShots.length+i)%visibleShots.length;
+ const photo=visibleShots[photoIndex],a=current().rows[photo.row-1],masked=photo.hidden&&!reveal;
+ const screen=masked?'<button class="cover" onclick="showPhoto(photoIndex,true)">'+ic('eye')+' Reveal screenshot spoiler</button>':
+  `<img id="screen" alt="${photo.caption} · ${a.w}" src="${images[photo.id]}">`;
+ const multiple=visibleShots.length>1;
+ dlg.classList.add('viewer');
+ modal(photo.caption,screen+`
+  <div class="pager">
+   ${multiple?'<button class="icon" aria-label="Previous screenshot" onclick="showPhoto(photoIndex-1)">'+ic('left')+'</button>':''}
+   <button class="primary" onclick="seek('${a.id}')">Go to checkpoint ${ic('down')}</button>
+   ${multiple?'<button class="icon" aria-label="Next screenshot" onclick="showPhoto(photoIndex+1)">'+ic('right')+'</button>':''}
+  </div>
+  <div class="credit"><span>${photoIndex+1} / ${visibleShots.length} · © Square Enix</span>
+  <a href="${sources[photo.source][1]}" target="_blank" rel="noopener noreferrer">Jegged · spoilers ${ic('link')}</a></div>`);
+ if(!masked&&multiple){
+  let x,y;
+  const img=$('#screen');
+  img.ontouchstart=e=>{x=e.touches.length===1?e.touches[0].clientX:null;y=e.touches[0].clientY};
+  img.ontouchend=e=>{
+   let t=e.changedTouches[0],dx=t.clientX-x;
+   if(x!==null&&Math.abs(dx)>55&&Math.abs(dx)>Math.abs(t.clientY-y)*1.4&&window.visualViewport?.scale<=1)showPhoto(photoIndex-Math.sign(dx));
+  }
+ }
+}
+dlg.addEventListener('close',()=>{if(!dlg.open)dlg.classList.remove('viewer')});
+dlg.addEventListener('keydown',e=>{
+ if(!dlg.classList.contains('viewer'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();showPhoto(photoIndex+(e.key==='ArrowRight'?1:-1))}
+});
+
+function guideTips(){
+ modal('What matters on this run?',
+ '<p>Choose <b>Platinum only</b> for trophy steps and the Barret route. Switch back to <b>Everything</b> for equipment, extra scenes and time-saving detours. Both views share your checkmarks.</p>'+
+ Object.entries({B:'Build a lead for Best Bromance. Each response helps, but you can miss an individual bonus and still get the date.',D:'Take care of this before you move on. Keep a separate save until the trophy or item is confirmed.',P:'You need this for a trophy. Unless the card gives a deadline, you can return later.',M:'A chance to collect optional loot or skills closes here. Missing these does not cost a trophy.',R:'A useful detour or shortcut. Take it if the reward suits your party.',T:'A trick or small discovery for this area. Tap Tips to read just these notes, or choose Checkpoints only in Filters to hide them. Tips never count toward progress.'}).map(([k,v])=>'<div class="key">'+tag(k)+'<p>'+v+'</p></div>').join('')+
+ choice('Best Bromance explained'+ic('right'),'overview()')+choice('Fort Condor trips and prizes'+ic('right'),'fortGuide()')+choice('PS4 trophy deadlines'+ic('right'),'deadline()'))
+}
+const visits=[
+ 'Before sleeping in Lower Junon.',
+ 'After sleeping there, before receiving the Dolphin Whistle.',
+ 'After receiving the whistle, before using it for the dolphin jump.',
+ 'After getting the buggy, before climbing the western stairs in Cosmo Canyon.',
+ 'After choosing the cave party, before clearing the Cave of the Gi. Park the buggy far outside town first so you can drive back.',
+ 'After the cave, before first speaking to Shera in Rocket Town.',
+ 'As soon as you first speak to Shera in Rocket Town. Go before continuing the events there.',
+ 'After getting the Tiny Bronco, before taking the Keystone.',
+ 'After the Gold Saucer date, before entering the Temple.',
+ 'After the Temple, before digging up the Lunar Harp.',
+ 'After waking the forest with the harp, before entering the capital.',
+ 'After sleeping in the capital, before descending.',
+ 'At the start of Disc 2. Go before the mountain climb, well before the third wind wall.',
+ 'As soon as you can fly freely, before visiting Mideel.'
+];
+const tripsByArea={6:[6],7:[7],8:[8,9,10,11],9:[12],10:[13]};
+function fortAlerts(){
+ const list=tripsByArea[groups.indexOf(current())];
+ if(!state.condor||!list||!['all','R'].includes(state.mode))return '';
+ return '<details class="instructions reminder"><summary>'+ic('down')+' Fort Condor · optional trips in this area</summary>'+list.map(i=>'<p>'+visits[i]+'</p>').join('')+'<button class="schedule" onclick="fortGuide()">Prizes and reminder settings '+ic('right')+'</button></details>'
+}
+function switchCondor(){state.condor=!state.condor;save();render();fortGuide()}
+function fortGuide(){
+ modal('Fort Condor',`
+ <p><b>Going for platinum?</b> Bring Barret and Red XIII on the first visit. Say yes twice to the seated man for +10 Barret. Leave for Junon. You can skip every optional battle and still do the required story defense on Disc 2.</p>
+ ${choice('Show later trips in relevant areas','switchCondor()',state.condor)}
+ <p><b>Want the gear?</b> Talk to the lookout upstairs with at least 4,000 gil. Hire troops to defend the fort. You can play once per visit listed below. Prizes follow wins by hired troops. If your party fights at the shack instead, you don’t advance the prize list.</p>
+ <h3>Rewards by field win</h3>
+ <dl class="wins">${[['1','Magic Comb · double materia growth for Red XIII'],['2','Peace Ring · blocks Confusion, Berserk, Sadness and Fury'],['3','3 Ethers · restore MP'],['4','Megalixir · refill the whole party’s HP and MP'],['5–6','5 Hi-Potions per win · restore HP'],['7','Superball · a weapon for Yuffie, also sold later in Junon'],['8–9','3 Turbo Ethers per win · refill MP'],['10–12','5 X-Potions per win · refill HP'],['13–14','3 Elixirs per win · refill HP and MP']].map(([n,p])=>'<dt>'+n+'</dt><dd>'+p+'</dd>').join('')}</dl>
+ <p>Missed the first trip? Your first field win still earns the comb. Some prize names display incorrectly in the game.</p>
+ <h3>When you can go back</h3>
+ <p>The game skips some battles while you can’t travel. These are the 14 playable visits. Only open the stretches you’ve reached.</p>
+ ${[[0,3,'Junon'],[3,6,'Buggy and Cosmo Canyon'],[6,9,'Rocket Town to the Temple'],[9,12,'After the Temple'],[12,14,'Disc 2']].map(([a,b,t])=>'<details class="instructions"><summary>'+ic('down')+t+'</summary>'+visits.slice(a,b).map(v=>'<p>'+v+'</p>').join('')+'</details>').join('')}
+ <hr>${choice('Sources for battles and rewards',"refs(['fortguide','Fort-Condor','steam','comb','weapons','Accessories','Items','jd','ach','g32'])")}`)
+}
+function routeToggle(){
+ const reading=state.mode==='T',name={all:'Everything',checks:'Checkpoints only',platinum:'Platinum only',...labels}[state.mode];
+ $('#route').innerHTML='<button class="switcher" aria-pressed="'+(state.mode==='platinum')+'" onclick="switchRoute()">'+ic('P')+' Platinum only <i></i></button><button class="tipSwitch" aria-pressed="'+reading+'" onclick="switchTips()">'+ic('T')+' Tips'+(reading?ic('close'):'')+'</button><button class="help" onclick="guideTips()">Guide key '+ic('info')+'</button>';
+ const filter=state.mode==='all'||state.mode==='platinum'?'':name;
+ const status=reading?'':[filter,state.hide?'Unchecked':''].filter(Boolean).join(' · ');
+ if(status)$('#route').insertAdjacentHTML('afterend','<button class="quick" id="status" onclick="clearFilters()">'+ic('close')+' Clear filters · '+status+'</button>');
+}
+function switchTips(){
+ if(state.mode==='T'){state.mode=state.lastMode||'all'}
+ else {state.lastMode=state.mode;state.mode='T'}
+ render()
+}
+function switchRoute(){
+ state.mode=state.mode==='platinum'?'all':'platinum';
+ render()
+}
+function detailBlock(a){
+ const text=a.steps.map(v=>'<p>'+fill(v)+'</p>').join('');
+ const extra=a.id==='r0-2'||a.id==='r1-0'||a.id==='r1-6'||a.id==='r7-4'?'<div class="direct">'+text+'</div>':a.steps.length?`<details class="instructions"><summary>${ic('down')}${a.prompt}</summary><div>${text}</div></details>`:'';
+ const spoiler=a.x?`<details class="spoiler"><summary>${ic('eye')}<span>Reveal spoiler</span></summary><p>${a.x}</p></details>`:'';
+ const fort=['r3-7','r5-6'].includes(a.id)?'<button class="schedule" onclick="fortGuide()">All fort trips and prizes '+ic('right')+'</button>':'';
+ return extra+fort+spoiler
+}
+
+function render(){
+ update();const g=current(),idx=groups.indexOf(g),rows=g.rows.filter(shown),items=g.items.filter(shown),active=state.mode!=='all'||state.hide;
+ $('#status')?.remove();routeToggle();thumbnails(g,rows);
+ $('#cards').innerHTML=fortAlerts()+items.map(a=>`<article id="${a.id}" class="${a.t==='T'?'tip':completed(a)?'done':''}">
+ ${a.t==='T'?'<span class="bulb">'+ic('T')+'</span>':`<button class="check" aria-label="Check off ${a.h}" aria-pressed="${completed(a)}" onclick="toggle('${a.id}')"><i>${ic('ok')}</i></button>`}
+ <div class="copy"><div class="loc">${tag(a.t)}<span class="where">${a.w}</span></div><h3>${a.h}</h3><p>${fill(a.b)}</p>${detailBlock(a)}</div>
+ <button class="ref" title="Sources" aria-label="Sources for ${a.h}" onclick="showSources('${a.id}')">${ic('ref')}</button></article>`).join('')+
+ (!items.length?'<div class="empty"><h3>'+(g.rows.some(matches)?'Area complete':'No matching checks here')+'</h3><p>Change filters or choose another area.</p><button class="primary" onclick="clearFilters()">Show all checks</button></div>':'');
+ let prev=idx-1;while(prev>=0&&!hasVisible(groups[prev]))prev--;let next=groups.findIndex((g,i)=>i>idx&&hasVisible(g));
+ $('.foot').innerHTML=(prev<0?'':'<button onclick="go('+prev+')">'+ic('left')+' Back</button>')+(next<0?active&&state.mode!=='platinum'?'<button class="primary" onclick="clearFilters()">Show full guide</button>':'<button class="primary" onclick="resumeGuide()">Review unchecked</button>':'<button class="primary" onclick="go('+next+')">Next '+(groups[next].d===state.d?'area':'disc '+groups[next].d)+ic('right')+'</button>');
+ document.querySelectorAll('details.spoiler').forEach(el=>el.ontoggle=()=>el.querySelector('span').textContent=el.open?'Hide spoiler':'Reveal spoiler')
+}
+for(let [name,fn] of Object.entries({search,settings,filter:filters,close:()=>dlg.close()})){let el=$('#'+name);el.onclick=fn;el.innerHTML=ic(name)+(name==='filter'?'<span class="wide">Filters</span>':'')}
+$('#jump').onclick=()=>modal('Disc '+state.d+' areas',areaList()+choice('Barret route','overview()'));
+dlg.onclick=e=>{if(e.target===dlg&&e.clientY<dlg.getBoundingClientRect().top)dlg.close()};
+document.onkeydown=e=>{if(!dlg.open&&e.key==='/'){e.preventDefault();search()}};
+render()
+</script>
+<!-- @licenses -->
+</body></html>

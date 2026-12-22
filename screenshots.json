@@ -1,0 +1,470 @@
+{
+  "Midgar · Sector 8 & 7": [
+    {
+      "id": "45",
+      "row": 1,
+      "caption": "Flower seller",
+      "hidden": false,
+      "source": "g1",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00045-Sector-8-Flower-Girl.webp"
+    },
+    {
+      "id": "53",
+      "row": 2,
+      "caption": "Train map",
+      "hidden": false,
+      "source": "g1",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00053-Sector-8-Jessie-Midgar-Model.webp"
+    },
+    {
+      "id": "61",
+      "row": 3,
+      "caption": "Seventh Heaven",
+      "hidden": false,
+      "source": "g1",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00061-Sector-7-Slums-Flower-Marlene.webp"
+    }
+  ],
+  "Sector 5 & Wall Market": [
+    {
+      "id": "131",
+      "row": 5,
+      "caption": "Dress shop",
+      "hidden": false,
+      "source": "g3",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00131-Wall-Market-Clothing-Shop.webp"
+    },
+    {
+      "id": "144",
+      "row": 6,
+      "caption": "Vending machine",
+      "hidden": false,
+      "source": "g3",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00144-Wall-Market-Inn-Buy-Drink.webp"
+    },
+    {
+      "id": "153",
+      "row": 8,
+      "caption": "Member’s Card",
+      "hidden": false,
+      "source": "g3",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00153-Wall-Market-Members-Card.webp"
+    }
+  ],
+  "Sewers & Shinra HQ": [
+    {
+      "id": "234",
+      "row": 4,
+      "caption": "Floor 62",
+      "hidden": false,
+      "source": "g6",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00234-Shinra-Building-Floor-62-Library.webp"
+    },
+    {
+      "id": "240",
+      "row": 5,
+      "caption": "Gym machine",
+      "hidden": false,
+      "source": "g6",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00240-Shinra-Building-Floor-64-Bang-On-It.webp"
+    },
+    {
+      "id": "256",
+      "row": 8,
+      "caption": "Specimen tank",
+      "hidden": false,
+      "source": "g6",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00256-Shinra-Building-Floor-68-Enemy-Skill-Materia.webp"
+    }
+  ],
+  "Kalm to Junon": [
+    {
+      "id": "310",
+      "row": 1,
+      "caption": "Piano prompt",
+      "hidden": false,
+      "source": "Nibelheim",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00310-Kalm-Flashback-Nibelheim-Tifas-Piano.webp"
+    },
+    {
+      "id": "354",
+      "row": 5,
+      "caption": "Long Range",
+      "hidden": false,
+      "source": "g9",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00354-Mythril-Mine-Long-Range-Materia.webp"
+    },
+    {
+      "id": "410",
+      "row": 9,
+      "caption": "Junon hall",
+      "hidden": false,
+      "source": "g10",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00410-Junon-Respectable-Inn-Enemy-Skill-Materia.webp"
+    }
+  ],
+  "Cargo ship to Corel": [
+    {
+      "id": "445",
+      "row": 2,
+      "caption": "Ifrit",
+      "hidden": false,
+      "source": "g11",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00445-Cargo-Ship-Ifrit-Materia.webp"
+    },
+    {
+      "id": "465",
+      "row": 4,
+      "caption": "Left drop",
+      "hidden": false,
+      "source": "g13",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00465-Mount-Corel-Wizard-Staff.webp"
+    },
+    {
+      "id": "521",
+      "row": 10,
+      "caption": "Ramuh",
+      "hidden": false,
+      "source": "g15",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00521-Corel-Prison-Ramuh-Materia.webp"
+    }
+  ],
+  "Buggy, Gongaga & Cosmo Canyon": [
+    {
+      "id": "719",
+      "row": 1,
+      "caption": "Mythril cave",
+      "hidden": false,
+      "source": "ach",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00719-Mythril.webp"
+    },
+    {
+      "id": "562",
+      "row": 8,
+      "caption": "Barret’s story",
+      "hidden": false,
+      "source": "g17",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00562-Cosmo-Canyon-Barret-Hear-More.webp"
+    },
+    {
+      "id": "590",
+      "row": 10,
+      "caption": "Added Effect",
+      "hidden": false,
+      "source": "g17",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00590-Cave-Gi-Added-Effect-Materia.webp"
+    }
+  ],
+  "Nibelheim & Rocket Town": [
+    {
+      "id": "627",
+      "row": 1,
+      "caption": "Mansion safe",
+      "hidden": false,
+      "source": "ach",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00627-Shinra-Mansion-Safe.webp"
+    },
+    {
+      "id": "646",
+      "row": 4,
+      "caption": "Pipe ladder",
+      "hidden": false,
+      "source": "g18",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00646-Mount-Nibel-Ladder.webp"
+    },
+    {
+      "id": "667",
+      "row": 5,
+      "caption": "Yoshiyuki",
+      "hidden": false,
+      "source": "g19",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00667-Rocket-Town-Yoshiyuki.webp"
+    }
+  ],
+  "Gold Saucer · return": [
+    {
+      "id": "721",
+      "row": 1,
+      "caption": "Small box",
+      "hidden": false,
+      "source": "Level-4-Limit-Breaks",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00721-Received-Great-Gospel.webp"
+    },
+    {
+      "id": "1553",
+      "row": 3,
+      "caption": "Speed Square",
+      "hidden": false,
+      "source": "Gold-Saucer-Games",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01553-Gold-Saucer-Speed-Square.webp"
+    },
+    {
+      "id": "700",
+      "row": 4,
+      "caption": "Battle Square",
+      "hidden": false,
+      "source": "g20",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00700-Gold-Saucer-Battle-Square.webp"
+    }
+  ],
+  "Temple & the northern trail": [
+    {
+      "id": "737",
+      "row": 2,
+      "caption": "Luck Plus",
+      "hidden": false,
+      "source": "g21",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00737-Temple-Ancients-Luck-Plus.webp"
+    },
+    {
+      "id": "740",
+      "row": 3,
+      "caption": "Clock room",
+      "hidden": false,
+      "source": "g21",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00740-Temple-Ancients-Clock-Move.webp"
+    },
+    {
+      "id": "751",
+      "row": 4,
+      "caption": "Bahamut",
+      "hidden": false,
+      "source": "ach",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00751-Temple-Ancients-Bahamut-Materia.webp"
+    }
+  ],
+  "Snowfields & the cliff": [
+    {
+      "id": "928",
+      "row": 2,
+      "caption": "Added Cut",
+      "hidden": false,
+      "source": "g26",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00928-Great-Glacier-Added-Cut.webp"
+    },
+    {
+      "id": "949",
+      "row": 3,
+      "caption": "Hidden Ribbon",
+      "hidden": false,
+      "source": "g27",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00949-Gaeas-Cliff-Ribbon.webp"
+    },
+    {
+      "id": "990",
+      "row": 6,
+      "caption": "Neo Bahamut",
+      "hidden": false,
+      "source": "g28",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-00990-Whirlwind-Maze-Neo-Bahamut-Materia.webp"
+    }
+  ],
+  "First free flight": [
+    {
+      "id": "1083",
+      "row": 2,
+      "caption": "Sage’s house",
+      "hidden": true,
+      "source": "Chocobo-Sage",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01083-Chocobo-Sages-House-Enemy-Skill-Materia.webp"
+    },
+    {
+      "id": "1103",
+      "row": 4,
+      "caption": "Old key",
+      "hidden": false,
+      "source": "g30",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01103-Mideel-Beat-Up-Useless-Old-Key.webp"
+    },
+    {
+      "id": "1100",
+      "row": 6,
+      "caption": "White chocobo",
+      "hidden": true,
+      "source": "g30",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01100-Mideel-Tickle-Chocobo.webp"
+    }
+  ],
+  "The first two missions": [
+    {
+      "id": "1127",
+      "row": 1,
+      "caption": "Train levers",
+      "hidden": true,
+      "source": "g31",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01127-Mount-Corel-Train-Levers-Up-Down.webp"
+    },
+    {
+      "id": "1140",
+      "row": 4,
+      "caption": "Fort defense",
+      "hidden": false,
+      "source": "Fort-Condor",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01140-Fort-Condor-Game-Top.webp"
+    },
+    {
+      "id": "1151",
+      "row": 5,
+      "caption": "Phoenix",
+      "hidden": true,
+      "source": "g32",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01151-Fort-Condor-Phoenix-Materia.webp"
+    }
+  ],
+  "Open travel & the submarine": [
+    {
+      "id": "1185",
+      "row": 3,
+      "caption": "Premium Heart",
+      "hidden": false,
+      "source": "Key-to-Sector-5",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01185-Wall-Market-Premium-Heart.webp"
+    },
+    {
+      "id": "1558",
+      "row": 5,
+      "caption": "Ghost Ship",
+      "hidden": false,
+      "source": "Kalm-Traveler",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01558-Underwater-Reactor-Ghost-Ship.webp"
+    },
+    {
+      "id": "1213",
+      "row": 7,
+      "caption": "Dock chests",
+      "hidden": false,
+      "source": "Da-Chao-Fire-Cavern",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01213-Underwater-Reactor-Leviathan-Scales.webp"
+    }
+  ],
+  "Underwater detours & the rocket": [
+    {
+      "id": "1364",
+      "row": 2,
+      "caption": "Conformer",
+      "hidden": false,
+      "source": "Sunken-Gelnika",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01364-Sunken-Gelnika-Research-Room-Conformer.webp"
+    },
+    {
+      "id": "1239",
+      "row": 4,
+      "caption": "Fire cave",
+      "hidden": false,
+      "source": "Da-Chao-Fire-Cavern",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01239-Da-Chao-Fire-Cavern-Cave.webp"
+    },
+    {
+      "id": "1258",
+      "row": 6,
+      "caption": "Rocket lock",
+      "hidden": false,
+      "source": "g36",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01258-Shinra-Rocket-Passcode.webp"
+    }
+  ],
+  "Before the last city mission": [
+    {
+      "id": "1316",
+      "row": 4,
+      "caption": "W-Item",
+      "hidden": false,
+      "source": "cheat",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01316-Winding-Tunnel-W-Item-Materia.webp"
+    },
+    {
+      "id": "1327",
+      "row": 7,
+      "caption": "HQ lockers",
+      "hidden": false,
+      "source": "g38",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01327-Shinra-Building-HP-Shout.webp"
+    },
+    {
+      "id": "1338",
+      "row": 8,
+      "caption": "Staircase",
+      "hidden": false,
+      "source": "g38",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01338-Midgar-Missing-Score.webp"
+    }
+  ],
+  "World map cleanup": [
+    {
+      "id": "1471",
+      "row": 1,
+      "caption": "Ancient Forest",
+      "hidden": false,
+      "source": "Ancient-Forest",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01471-World-Map-Ancient-Forest.webp"
+    },
+    {
+      "id": "1529",
+      "row": 4,
+      "caption": "Island location",
+      "hidden": false,
+      "source": "Materia-Caves",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01529-World-Map-Knights-Round-Materia-Cave.webp"
+    },
+    {
+      "id": "1530",
+      "row": 4,
+      "caption": "Cave reward",
+      "hidden": false,
+      "source": "Materia-Caves",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01530-Knights-Round-Materia-Cave.webp"
+    }
+  ],
+  "Northern Cave": [
+    {
+      "id": "1390",
+      "row": 4,
+      "caption": "Mega All",
+      "hidden": false,
+      "source": "g39",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01390-Northern-Cave-Mega-All-Materia.webp"
+    },
+    {
+      "id": "1397",
+      "row": 5,
+      "caption": "W-Magic",
+      "hidden": false,
+      "source": "g39",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01397-Northern-Cave-W-Magic-Materia.webp"
+    },
+    {
+      "id": "1532",
+      "row": 6,
+      "caption": "Magic Pot",
+      "hidden": false,
+      "source": "ap",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01532-Northern-Cave-Magic-Pot-Gimme-Elixir.webp"
+    }
+  ],
+  "Final trophy check": [
+    {
+      "id": "1554",
+      "row": 1,
+      "caption": "Kalm location",
+      "hidden": false,
+      "source": "Kalm-Traveler",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01554-World-Map-Kalm.webp"
+    },
+    {
+      "id": "1555",
+      "row": 1,
+      "caption": "Traveler’s house",
+      "hidden": false,
+      "source": "Kalm-Traveler",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01555-Kalm-Traveler-Location.webp"
+    },
+    {
+      "id": "1408",
+      "row": 4,
+      "caption": "Last stop",
+      "hidden": true,
+      "source": "g39",
+      "original": "https://jegged.com/img/Games/Final-Fantasy-VII/Walkthrough/FFVII-01408-Northern-Cave-Bottom.webp"
+    }
+  ]
+}

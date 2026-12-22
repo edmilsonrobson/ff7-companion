@@ -1,0 +1,1 @@
+Light paper with dark ink, jade interaction color, miniature illustrated landscapes and precise printed chapter numbers. Use a compact control strip, scannable lists and roomy touch targets. Keep plot details closed by default.
